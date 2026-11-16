@@ -19,7 +19,7 @@
   [3] Parkometer (esriGeometryPoint)
       felt: OBJECTID, Type, publikum_Gate, publikum_PBetingelser, Automatnummer, pubklikum_AntallPlasser, publikum_tilleggsinfo, Shape
       maxRecordCount: 2000
-      Type-verdier: ['552 Automat', '552 Parkometer']
+      Type-verdier: []
   [4] EL-Ladeplass (esriGeometryPoint)
       felt: publikum_Gate, publikum_PBetingelser, pubklikum_AntallPlasser, publikum_tilleggsinfo, OBJECTID, Shape
       maxRecordCount: 2000
