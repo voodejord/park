@@ -12,14 +12,14 @@
   [1] Parkeringsautomater (esriGeometryPoint)
       felt: OBJECTID, Type, publikum_Gate, publikum_PBetingelser, Automatnummer, pubklikum_AntallPlasser, publikum_tilleggsinfo, Shape
       maxRecordCount: 2000
-      Type-verdier: ['552 Automat', '552 Parkometer']
+      Type-verdier: []
   [2] HC-parkering (esriGeometryPoint)
       felt: OBJECTID, adressenavn, informasjon, gatelangsparkering, fortauskant_mindre_enn25cm, overbygg_parkeringsplaa, stigninggrader, byggingpagar, bredde_cm, lengde_cm, bildefil1, bildefil2, bildefil3, bilde1_t, bilde2_t, bilde3_t, SHAPE
       maxRecordCount: 2000
   [3] Parkometer (esriGeometryPoint)
       felt: OBJECTID, Type, publikum_Gate, publikum_PBetingelser, Automatnummer, pubklikum_AntallPlasser, publikum_tilleggsinfo, Shape
       maxRecordCount: 2000
-      Type-verdier: []
+      Type-verdier: ['552 Automat', '552 Parkometer']
   [4] EL-Ladeplass (esriGeometryPoint)
       felt: publikum_Gate, publikum_PBetingelser, pubklikum_AntallPlasser, publikum_tilleggsinfo, OBJECTID, Shape
       maxRecordCount: 2000
