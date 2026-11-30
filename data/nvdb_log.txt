@@ -9,6 +9,6 @@
   type 96: 7200
   type 96: 8000
   type 96: 8800
-  type 96: 8941
+  type 96: 8940
 56 stolper med 552 + tekstløst 808 – henter skiltpunkt-egenskaper
-8941 skiltplater hentet, 2155 relevante -> /home/runner/work/park/park/data/nvdb_skilt.geojson Counter({'forbud': 1030, 'parkering': 979, 'boligsone': 146})
+8940 skiltplater hentet, 2155 relevante -> /home/runner/work/park/park/data/nvdb_skilt.geojson Counter({'forbud': 1030, 'parkering': 979, 'boligsone': 146})
